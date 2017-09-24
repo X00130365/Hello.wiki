@@ -9,8 +9,11 @@ The cost of finding and correcting defects represents one of the most expensive 
 It is fact that it will not be possible to eliminate all defects from the software. While defects may be inevitable, we can minimize their number and impact on our projects. To do this, project management team needs to implement a defect management process (DMP) that focuses on preventing defects, finding defects as early as possible in the process, and minimizing the impact of defects.[1]"
 
 ###  There are Multiple parts to manage this process - 
-
-Defect Prevention, Baseline delivery, Defect Discovery, Defect Resolution and Process Improvement.
+1.Defect Prevention
+2.Baseline delivery
+3.Defect Discovery
+4.Defect Resolution
+5.Process Improvement
 
 ### A Little bit on Each area
 Defect Prevention - Improving quality and productivity, preventing defects although it is very tough to rid them of defects completely.
